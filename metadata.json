@@ -1,0 +1,6 @@
+{
+  "name": "LUC | Qeshm Island Luxury Retreat",
+  "description": "LUC (لوک) — A private boutique island villa retreat on Qeshm Island, Persian Gulf. Your Second Home, Beyond the Ordinary.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

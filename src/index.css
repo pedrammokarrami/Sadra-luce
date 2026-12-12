@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ivory: #F7F4EE;
+  --color-sand: #E9E1D3;
+  --color-ocean: #0F2C3F;
+  --color-seagreen: #4D6E68;
+  --color-stone: #8C857B;
+  --color-charcoal: #1E2022;
+  --font-display: "Cormorant Garamond", "Vazirmatn", Georgia, serif;
+  --font-sans: "Manrope", "Vazirmatn", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-fa: "Vazirmatn", "Manrope", sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #F7F4EE;
+    color: #1E2022;
+    font-family: var(--font-sans);
+  }
+
+  html[dir="rtl"] body {
+    font-family: var(--font-fa);
+  }
+
+  html[dir="rtl"] .font-editorial {
+    font-family: var(--font-fa);
+    letter-spacing: 0 !important;
+  }
+
+  html[dir="rtl"] [class*="tracking-"] {
+    letter-spacing: 0 !important;
+  }
+
+  h1, h2, h3 {
+    text-wrap: balance;
+  }
+}
+
+.font-editorial {
+  font-family: var(--font-display);
+}
+
+.tabular-figures {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.cesium-luc-credit .cesium-credit-logoContainer,
+.cesium-luc-credit .cesium-credit-expand-link {
+  display: none !important;
+}
+
+.cesium-luc-credit .cesium-credit-textContainer {
+  display: inline !important;
+  font-size: 10px !important;
+  color: rgba(233, 225, 211, 0.52) !important;
+  text-shadow: none !important;
+}
+

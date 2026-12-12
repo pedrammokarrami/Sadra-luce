@@ -1,0 +1,218 @@
+export type Language = 'en' | 'fa';
+
+export interface Translations {
+  common: {
+    brand: string;
+    brandPersian: string;
+    location: string;
+    conceptTag: string;
+    conceptDisclaimer: string;
+    ownerInputBadge: string;
+    learnMore: string;
+    discover: string;
+    requestStay: string;
+    skipIntro: string;
+    replayIntro: string;
+    close: string;
+    languageLabel: string;
+    switchToLanguage: string;
+  };
+  nav: {
+    villa: string;
+    experiences: string;
+    island: string;
+    wellness: string;
+    gallery: string;
+    bookYourStay: string;
+    home: string;
+    menu: string;
+  };
+  earth: {
+    persianSlogan: string;
+    englishSlogan: string;
+    discoverLuc: string;
+    scrollInstruction: string;
+    conceptualLabel: string;
+    webglFallbackNote: string;
+  };
+  home: {
+    heroTitle: string;
+    heroSubtitle: string;
+    discoverVilla: string;
+    exploreIsland: string;
+    introKicker: string;
+    introTitle: string;
+    introBody: string;
+    villaKicker: string;
+    villaTitle: string;
+    villaBody: string;
+    exploreTheVilla: string;
+    experiencesKicker: string;
+    experiencesTitle: string;
+    experiencesSubtitle: string;
+    islandKicker: string;
+    islandTitle: string;
+    islandBody: string;
+    exploreQeshm: string;
+    wellnessKicker: string;
+    wellnessTitle: string;
+    wellnessBody: string;
+    exploreWellness: string;
+    galleryKicker: string;
+    galleryTitle: string;
+    openGallery: string;
+    finalCtaTitle: string;
+    finalCtaSubtitle: string;
+    contactConcierge: string;
+  };
+  villa: {
+    kicker: string;
+    title: string;
+    subtitle: string;
+    archIntroTitle: string;
+    archIntroBody: string;
+    sections: {
+      exterior: { title: string; body: string };
+      living: { title: string; body: string };
+      bedrooms: { title: string; body: string };
+      pool: { title: string; body: string };
+      sauna: { title: string; body: string };
+      terrace: { title: string; body: string };
+      views: { title: string; body: string };
+    };
+    specsTitle: string;
+    specsDisclaimer: string;
+    viewer3dTitle: string;
+    viewer3dSubtitle: string;
+    viewerConceptNotice: string;
+    uploadGlbLabel: string;
+    resetToConcept: string;
+    loadedModelPrefix: string;
+    loadError: string;
+    cameraPresets: {
+      overview: string;
+      pool: string;
+      horizon: string;
+      courtyard: string;
+    };
+    locationTitle: string;
+    locationBody: string;
+    reserveCta: string;
+  };
+  experiences: {
+    kicker: string;
+    title: string;
+    subtitle: string;
+    highlightsTitle: string;
+    durationLabel: string;
+    requestButton: string;
+    conciergeNote: string;
+  };
+  island: {
+    kicker: string;
+    title: string;
+    subtitle: string;
+    mapTitle: string;
+    mapSubtitle: string;
+    filterAll: string;
+    filterNature: string;
+    filterCoast: string;
+    filterCulture: string;
+    villaMarkerTitle: string;
+    villaMarkerStatus: string;
+    natureCultureTitle: string;
+    natureCultureBody: string;
+    mangroveTitle: string;
+    mangroveBody: string;
+    beachesTitle: string;
+    beachesBody: string;
+    localTitle: string;
+    localBody: string;
+  };
+  wellness: {
+    kicker: string;
+    title: string;
+    subtitle: string;
+    pillars: {
+      yoga: { title: string; body: string };
+      meditation: { title: string; body: string };
+      sunrise: { title: string; body: string };
+      relaxation: { title: string; body: string };
+    };
+    privateTitle: string;
+    privateBody: string;
+    breathTitle: string;
+    breathSubtitle: string;
+    breathInhale: string;
+    breathHold: string;
+    breathExhale: string;
+    breathStart: string;
+    breathStop: string;
+    requestWellness: string;
+  };
+  gallery: {
+    kicker: string;
+    title: string;
+    subtitle: string;
+    filters: {
+      all: string;
+      architecture: string;
+      poolSauna: string;
+      nature: string;
+      wellness: string;
+    };
+    reelTitle: string;
+    reelSubtitle: string;
+    playReel: string;
+    pauseReel: string;
+    prevImage: string;
+    nextImage: string;
+  };
+  reservation: {
+    kicker: string;
+    title: string;
+    subtitle: string;
+    hostConfirmationNotice: string;
+    ownerNumberPendingNotice: string;
+    form: {
+      checkIn: string;
+      checkOut: string;
+      guests: string;
+      guestName: string;
+      guestNamePlaceholder: string;
+      phoneNumber: string;
+      phonePlaceholder: string;
+      preferredExperiences: string;
+      additionalMessage: string;
+      additionalPlaceholder: string;
+      submit: string;
+      nightsLabel: string;
+    };
+    errors: {
+      checkInRequired: string;
+      checkOutRequired: string;
+      checkOutAfterCheckIn: string;
+      guestsRange: string;
+      guestNameRequired: string;
+      phoneRequired: string;
+    };
+    previewTitle: string;
+    copyMessage: string;
+    copied: string;
+    openWhatsApp: string;
+    conciergeFabLabel: string;
+    conciergeModalTitle: string;
+    conciergeModalBody: string;
+    goToFullForm: string;
+  };
+  footer: {
+    sloganEn: string;
+    sloganFa: string;
+    pagesTitle: string;
+    contactTitle: string;
+    whatsappLabel: string;
+    instagramLabel: string;
+    emailLabel: string;
+    rights: string;
+  };
+}
